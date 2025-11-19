@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Uma Pokedex interativa com HTML, CSS e JS puro.">
+    <title>Pokedex (JS Puro)</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="js/service/ApiService.js" defer></script>
+    <script src="js/model/PokemonModel.js" defer></script>
+    <script src="js/view/PokemonView.js" defer></script>
+    <script src="js/controller/PokemonController.js" defer></script>
+    
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+    <div class="container">
+        
+        <header class="header">
+            <h1 class="title">Pokedex</h1>
+            <p class="subtitle">Bem vindo a sua Pokedex (JS Puro)</p>
+        </header>
+
+        <search class="pesquisa">
+            <form id="form-pesquisa">
+                <label for="input-pesquisa" class="visually-hidden">Pesquisar Pokémon:</label>
+                <input 
+                    type="search" 
+                    id="input-pesquisa" 
+                    placeholder="Digite o nome ou ID do Pokémon" 
+                    required 
+                >
+                <button type="submit">Pesquisar</button>
+            </form>
+        </search>
+
+        <main class="main">
+            <div id="loading" class="loading hidden" role="status">Carregando...</div>
+            
+            <div id="error" class="error hidden" role="alert"></div>
+            
+            <div id="pokemon-container" class="pokemon-grid"></div>
+
+        </main> </div> <div id="modal-overlay" class="modal-overlay hidden">
+        <div id="modal-content" class="modal-content">
+            <button id="modal-close-btn" class="modal-close-btn" aria-label="Fechar modal">&times;</button>
+            <div id="modal-body" class="modal-body"></div>
+        </div>
+    </div>
+
+</body>
+</html>
